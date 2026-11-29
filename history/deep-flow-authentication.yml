@@ -1,7 +1,7 @@
 url: https://auth.deepflow.com/realms/deepflow/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 300
-lastUpdated: 2026-11-28T23:00:20.957Z
+responseTime: 428
+lastUpdated: 2026-11-29T23:00:34.052Z
 startTime: 2026-09-03T11:24:50.585Z
 generator: Upptime <https://github.com/upptime/upptime>
