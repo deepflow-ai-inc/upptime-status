@@ -1,7 +1,7 @@
 url: https://api.deepflow.com/k8s-probes/liveness
 status: up
 code: 200
-responseTime: 260
-lastUpdated: 2026-12-24T23:00:36.738Z
+responseTime: 300
+lastUpdated: 2026-12-25T23:00:32.515Z
 startTime: 2026-09-03T11:24:50.021Z
 generator: Upptime <https://github.com/upptime/upptime>
